@@ -7,14 +7,15 @@
 ![平台](https://img.shields.io/badge/platform-Windows%20x64-4a6fa5)
 ![引擎](https://img.shields.io/badge/Unity-6000.6.12f1-222c37)
 ![构建日期](https://img.shields.io/badge/build-2026--12--20-8a6d3b)
+[![下载](https://img.shields.io/github/v/release/halibote-coder/riverfire-valley?label=download&color=2f6fb3)](https://github.com/halibote-coder/riverfire-valley/releases/latest)
 
 ![聚落总览](docs/screenshots/1-overview.jpg)
 
 ## 快速开始
 
-1. 点右上角 **Code → Download ZIP**，或者 `git clone` 本仓库。
-2. 解压后进入 **`game/`** 目录。
-3. 双击 **`game/RiverValley.exe`** 即可开玩（绿色版，无需安装）。
+1. 到 [Releases](https://github.com/halibote-coder/riverfire-valley/releases/latest) 下载 **`RiverValley-v0.19.0-win64.zip`**（约 39 MB），解压到任意目录；
+   或者点右上角 **Code → Download ZIP** / `git clone` 本仓库，使用其中的 `game/` 目录。
+2. 双击解压出来的 **`RiverValley.exe`** 即可开玩（绿色版，无需安装）。
 
 > - 若 Windows 弹出「Windows 已保护你的电脑」：点 **更多信息 → 仍要运行**（游戏未购买数字签名，不是病毒）。
 > - 若杀毒软件误报：把整个 `game/` 文件夹加入白名单。
