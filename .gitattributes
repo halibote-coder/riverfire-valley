@@ -1,0 +1,31 @@
+# 统一换行与文本识别，避免二进制资源被当成文本 diff / 转换
+* text=auto
+
+# 可执行文件与 Unity 资源按二进制处理
+*.exe binary
+*.dll binary
+*.assets binary
+*.resS binary
+*.resource binary
+*.unity3d binary
+*.bundle binary
+*.jpg binary
+*.png binary
+*.pdb binary
+*.so binary
+*.a binary
+*.dylib binary
+
+# 文档保持 LF 以外不强改（Windows 玩家用记事本打开也正常）
+*.md text eol=lf
+*.txt text
+
+# 可玩构建目录内不做任何换行转换，保证克隆下来字节与打包产物一致
+game/** -text
+玩前必读.txt -text
+
+# 语言统计
+*.cs linguist-language=C#
+*.md linguist-documentation
+game/** linguist-vendored
+docs/screenshots/** linguist-vendored
